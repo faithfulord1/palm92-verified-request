@@ -4,6 +4,12 @@
 
 Palm92 Verified Request is an evidence-first verification platform for confirming whether high-risk requests, payments, donation appeals, emergency messages and organisational actions were genuinely authorised before people act.
 
+## Start with the learning demonstrations
+
+- [Before You Pay: original LinkedIn video](https://www.linkedin.com/feed/update/urn:li:activity:7540194712448831488/) introduces the verification-first decision process.
+- [ScamShield practice exercise](https://github.com/faithfulord1/faithfulord1/blob/main/scamshield.html) contains three fictional learning scenarios. Open the HTML locally to try it. It is not a live detection or verification service.
+- [PALM92 Responsible AI workshop preview](https://github.com/faithfulord1/faithfulord1/blob/main/workshop-sample.md) shows how to map evidence and human approval. No customer data is needed for the sample.
+
 ## The problem
 
 People increasingly receive believable messages through WhatsApp, email, social media, voice notes and video. A message can look authentic, use a trusted person's name or image, and still ask the recipient to send money, disclose information or take an unsafe action.
